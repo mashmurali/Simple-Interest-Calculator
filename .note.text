@@ -1,0 +1,164 @@
+- flat(depth):return a new array with reduced dimension.. if depth is "infinity"
+- includes (array-item): return a boolean value based on the array value present in the existing array or not
+-splice(index,deletecount): return a new array with removed items
+-reverse() : return a new array with reverse an existing array
+-concat(item) : return new array to join with existing array 
+- join()
+
+-Object: used to store data as key- value pair, {key1:value,.....}
+
+
+
+
+
+    -to check whether a key is present in an object or not 
+       -use "in" operator
+
+
+
+- array off objects
+    -
+
+
+-Object: used to store data as key-value pair, {key1:value,......}
+    -Exception /Run time error Handling in JS: use try-catch block
+    -OOPS: Object Oriented Programming
+-Basic Concepts:
+    - class: Blueprint of Object, can have some properties and functions, use keyword Class., functions iside a class is known a methode.
+    predefined methode in class is "constructor" is initilizing class properties.
+    -object: Real world entity. this is used to access class properties/ functions outside aclass. to create object: "new className()"
+    -reference: "this" keyword used to link properties /functions with its own class
+
+
+
+    ------------------------
+    javascript front end 
+    ------------------------
+
+1. used to provide behaviour of html element
+2.applying js in html elements
+
+  -external js
+  -internl js
+3.DOM (document object model) Ttree structural
+
+4.Events : Triggered by user actions, events occur in html page
+    -mouse related events(scroll,click) touch related events
+5.handling evennts in HTML : event-function call()inside html element
+6.access/update elements in HTML
+    -using innerlements
+
+10. working Browsers JS Runtime environment 
+
+    -  Javascript engines it handles JS excution, convert JS code to code  undrstandable by browser Engines.
+        -Call stack : used to keep track of currently excuting functions, make sure each one finishes before moving to next.  ONly one call stack engine in JS engine that is knnown as single threatended programming languages.    
+        - can handle 2 type of functions
+                -syncronous functions : functions that excutes without a delay
+                -Asyncronous functions : functions with delay
+                - Call back funnctions:
+                - Web APIs:
+
+
+
+2.API(application programming interface):
+
+    -types of API's:Based on Different Communication.
+        -REST API/ SOAP : Client-over communication.
+        -SOCKET : web chating application.
+        -GRAPHQL
+13. URL : Uniform resource Locator
+
+15. JSON : (javascript object notation) is data format Transfer data from one application to another using internet
+        - Data stored as a key value pairs, here  key must be always a string"
+16. API call in JS: AJAX(asynchronous javascript and XML)
+        -1. API calling using "XMLHttpRequest" (XHR)
+            -XMLHttpRequest class has predifined fumctions and properties to make sending request and response between application in internet.
+                -Object of XMLHttpRequest used to interact with server application
+                -XMLHttpRequest Class properties:
+                -ready state : return a number which indicates state of a request, if readystate==4 then request recieves the response.
+                -ResponseText : return a string that contain the response to the request as ResponseText
+                -status : return response statuse code of the request.
+                -XMLHttpRequest class methods :
+                        -Open() : Used to initiate a request
+                        -send() : Used to Send the Request
+
+             Steps of XMLHttpRequest 
+                    ------------
+(Open => Send => Readystate => ResponseText => status)
+
+
+Events :
+    -onreadystatechange : event to occur whenever readystate changes
+
+    HTTP Methods 
+    -GET : used to get/ read data from an application
+    -POST : used to create/ store data
+    -PUT : used to update data completely
+    PATCH :used to update data partially
+    DELETE : used to remove data 
+
+
+
+
+2.REACT app creation
+    -CRA ( using create-react-app command) :npx create-react
+3.File and folder structure of react app using vite
+4.components : used to dispay content in browser. to create component create a js/jsx file with filename start with capital letters
+    -create  react component in 2 types:
+        -function based components/stateless components:
+        -class based components/stateful components:
+        -function  based components : used js pue function to build component, function name must similar to its filename, function must return jsx code.("stateless components")
+
+        -life cycle methodes of react components
+        -mounding phase : putting JSX to DOM
+            -constructor()
+            -getderivedStateFromProps()
+            -render()
+            -ComponentDidMounnt()
+        -UPdating phase : when component get uploded
+            -getDerivedStateFromProps()
+            -SHouldComponentUpdate()
+            -render()
+            -getSnapshotBeforeUpdate()
+            -componentDidUpdate()
+        -Unmounding Phase : removing component from DOM
+            -componentWillUnmount()
+        -Difference b.w class based v/s functional components
+
+
+
+5. Data sharing b.w REACT commponents.
+    -data can be shared from parent to child using "props"  
+
+6. Props : its a prperty of a compnent. i is a object used to transfer data from parent component to child component.to access parent data in child we have to use props. props usd i the chid component function  argument.
+7,conditional rendering : used based on conditional rendering jsx element in browser, using if-else statement (ternary operator)  :/ if statement (&& operator)
+8. List in React: use map array method, set key attribute to duplicating jsx element in a list. and also use () instead of {} in call back method.
+9. CSS styling  in React : different ways to apply css to jsx elements  
+    -inline css
+        -syntax ; style=({csspropert:"value"})
+    -External CSS: Define css style in an external css file, lin css to component file using import statement.
+
+    -CSS module file : file with extensions module.css is known as module file. in this we have to definne style in class. to use module css file we have to import it to component file.
+        -Import variable_name from "module css file path", to applu style in component 
+
+10. Event handling in react:
+    -Binding functions without argument syntax: event={function call}
+    -Binding function with argument: event={(=>FunctionName(argument))}
+    -Binding functions with argument as events: event = {(event)=>functionName (event)}
+    11. State in React: state do rerendering in React,
+            used to store data of a component.
+11.state in react : used to store data of a component. when state value changes compoent will render.
+12. Hook in React : predefined methods in react is known as hook. Used to provide "react component" features to functional based component. to use hook in a functtional component, it has call the hook.
+        Rules to call hooks in functional component :
+            -Import hook in component file
+            -to  use hook in component call the hook in top level of component
+            -Hook cannot be conditional
+        -Based on react features there are different type of hooks available.
+            -buildin hooks:
+                -useState(initial-value) : used to create state in funnctional component 
+        -useEffect()
+    -Custom Hooks: Create a js file to define a specific function from a special task. then export function from filramd the file name should be start from "use" keyword
+
+13. form handling in react : there are 2 different ways to manage  data innside form by a component.
+    -controlled components: are components which ways  to manage data inside the form by a component.
+    -Incontrolled Components: components access form data using its DOM elements reference
